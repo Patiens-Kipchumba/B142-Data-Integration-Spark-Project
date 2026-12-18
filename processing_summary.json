@@ -1,0 +1,14 @@
+{
+    "source_file": "export.csv",
+    "raw_records": 364038,
+    "cleaned_records": 364038,
+    "fact_records": 364038,
+    "integrated_records": 364038,
+    "product_dimension_records": 43626,
+    "supplier_dimension_records": 548,
+    "date_dimension_records": 29,
+    "unmatched_product_keys": 0,
+    "unmatched_supplier_keys": 0,
+    "unmatched_date_keys": 0,
+    "parquet_records": 364038
+}
